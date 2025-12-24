@@ -1,0 +1,21 @@
+//emulates a brwoser or a user
+
+### test get/website
+GET http://localhost:8383
+
+### test get/dashboard
+GET http://localhost:8383/dashboard
+
+### test get/api/data
+GET http://localhost:8383/api/data
+
+### test post/api/data
+POST http://localhost:8383/api/data
+Content-Type: application/json
+
+{
+    "name": "test"
+}
+
+### test delete/api/data
+DELETE http://localhost:8383/api/data/1
